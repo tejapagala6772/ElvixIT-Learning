@@ -1,0 +1,17 @@
+# Training & inference configuration
+random_state: 42
+test_size: 0.2
+model:
+  type: LogisticRegression
+  max_iter: 200
+  class_weight: balanced
+vectorizer:
+  type: TfidfVectorizer
+  ngram_range: [1, 2]
+  min_df: 2
+  max_df: 0.95
+  lowercase: true
+  stop_words: english
+threshold:
+  # default decision threshold for "fake" class (positive class)
+  value: 0.5
